@@ -38,10 +38,9 @@ namespace ExurbFinder
 
     class DataPersistence
     {
-        //Environment.UserName
         private string rootTestFolder = $"C:\\Users\\{Environment.UserName}\\Documents\\";
         private string thisSettingsFile = "ExurbFinder.dat";
-        private IFormatter formatter;// = new BinaryFormatter();
+        private IFormatter formatter;
         private SerData dataObject;
         private string errorMsg = "";
 
@@ -83,7 +82,6 @@ namespace ExurbFinder
                 {
                     errorMsg = ex.Message;
                 }
-
             }
             else
             {
@@ -109,7 +107,6 @@ namespace ExurbFinder
             string[] retData = new string[] { dataObject.Text, dataObject.Path };
             return retData;
         }
-
 
         public string getAnyExpectionMessages()
         {
